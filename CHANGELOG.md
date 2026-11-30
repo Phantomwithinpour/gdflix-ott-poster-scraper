@@ -9,15 +9,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/jylP8rNMeLe5PIKy2">
+<a href="https://share.google/liihtx7n5fPKmqBHG">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD_SCRAPER-FF007F?style=for-the-badge&logo=python&logoColor=white&labelColor=7209B7" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/jylP8rNMeLe5PIKy2">
+<a href="https://share.google/liihtx7n5fPKmqBHG">
   <img src="https://img.shields.io/badge/🚀_LIVE_DEMO-7209B7?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=3A0CA3" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/jylP8rNMeLe5PIKy2">
+<a href="https://share.google/liihtx7n5fPKmqBHG">
   <img src="https://img.shields.io/badge/📚_DOCUMENTATION-3A0CA3?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=10002B" height="50"/>
 </a>
 
@@ -263,7 +263,7 @@ If a specific site changes its layout and breaks the scraper, please open an iss
 
 <div align="center">
 
-<a href="https://share.google/jylP8rNMeLe5PIKy2">
+<a href="https://share.google/liihtx7n5fPKmqBHG">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_GDFLIX_SCRAPER-FF007F?style=for-the-badge&logo=python&logoColor=white&labelColor=7209B7" height="55"/>
 </a>
 
